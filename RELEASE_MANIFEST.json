@@ -1,0 +1,27 @@
+{
+  "build": 45,
+  "package_version": "0.32.0",
+  "project": "NSE-Equity-Research",
+  "change": "GitHub Pages deployment workflow, current README status, and deployment documentation",
+  "validation": {
+    "automated_tests": "260 passed; tests/test_database.py excluded because DuckDB/PyArrow integration dependencies are unavailable in this runtime",
+    "python_compileall": "passed",
+    "dashboard_javascript_syntax": "passed",
+    "workflow_yaml_parse": "4 workflows parsed",
+    "release_static_status": "PASS",
+    "pages_packaging_simulation": "PASS",
+    "local_environment_status": "UNSUPPORTED (Python 3.13; declared range >=3.11,<3.13)",
+    "acceptance_status": "BLOCKED (empty active universe and outstanding live acceptance tests)",
+    "public_deployment": "NOT PERFORMED (requires user GitHub repository and Pages enablement)"
+  },
+  "network_requests": 0,
+  "usage_budget_reserved": false,
+  "included": "Project source, scripts, tests, configuration, docs, dashboard, GitHub Pages workflow and current data/report state",
+  "excluded": [
+    ".git",
+    "__pycache__",
+    ".pytest_cache",
+    "*.pyc",
+    "logs runtime contents"
+  ]
+}
